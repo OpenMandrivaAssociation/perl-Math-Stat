@@ -2,11 +2,11 @@
 
 Name:		perl-%{module}
 Version:	0.1
-Release:	11
+Release:	12
 Summary:	Perform Sample Statistics on Arrays
 License:	GPL or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{module}
+Url:		https://metacpan.org/dist/Math-Stat
 Source:		http://www.cpan.org/modules/by-module/Math/%{module}-%{version}.tar.bz2
 
 BuildRequires:	make
